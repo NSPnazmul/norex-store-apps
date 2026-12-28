@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nspnazmul.github.io/norex-store-apps/sitemap.xml
