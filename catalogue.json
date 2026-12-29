@@ -1,7 +1,7 @@
 {
  "store": "Norex Store",
  "base": "https://norex-store-772a6.web.app",
- "updated": "2026-12-28T14:53:18+08:00",
+ "updated": "2026-12-29T08:05:46+08:00",
  "apps": [
   {
    "id": "nexora-search",
@@ -17,6 +17,21 @@
    "sha256": "97a6bb8957065686e1d3279a9be2390b5f6df438382cf4072598f5fa89e35222",
    "desc": "মুখে বললেই সার্চ — বাংলা/English ভয়েস ব্রাউজার।",
    "long": "বড় মাইক বাটনে বললেই Google/YouTube/Bing-এ খোঁজে, লিখেও সার্চ হয়। ট্যাব, বুকমার্ক, হিস্টোরি। ইন্টারনেট লাগবে, ভয়েস Google সার্ভিসে চেনা হয়।"
+  },
+  {
+   "id": "speakmate",
+   "name": "SpeakMate — ইংরেজি কথা বন্ধু",
+   "cat": "শিক্ষা",
+   "icon": "icons/speakmate.png",
+   "apk": "https://github.com/NSPnazmul/norex-store-apps/releases/download/v1/SpeakMate.apk",
+   "pkg": "com.nexora.speakmate",
+   "versionCode": 60,
+   "ver": "6.0",
+   "sizeBytes": 1173171,
+   "size": "1.1 MB",
+   "sha256": "c747483a280e892814b662109c51009e26b64f80399a0b71302bee6bf37da933",
+   "desc": "মুখে ইংরেজিতে কথা বলো — AI বন্ধু উত্তর দেয়, বাংলা বোঝে।",
+   "long": "একটানা ইংরেজি কথোপকথন, বাংলা বললে বুঝে ইংরেজি শেখায়, আবেগ বোঝে, মেয়ে ভয়েস, ঠোঁট-নড়া AI চরিত্র। স্কুল Class 1-10 chapter পড়ে শোনায় ও প্রশ্নের উত্তর দেয়। স্মার্ট সাজানো কথোপকথন, পুরোপুরি AI নয়; ভয়েস Google সার্ভিসে, ইন্টারনেট লাগতে পারে।"
   },
   {
    "id": "claude-course",
